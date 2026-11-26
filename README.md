@@ -4,11 +4,8 @@
 > Well tested, but still new... please raise an issue if one is found!
 
 Swiss army knife command line tool for Plex library maintenance. Built on [python-plexapi](https://python-plexapi.readthedocs.io/), which talks to the
-server through its API.  This tool is designed to cover tasks that would otherwise mean editing the Plex database file directly, which is risky to do by hand.
+server through its API.  This tool is designed to cover tasks that would otherwise mean editing the Plex database file directly, which is risky to do by hand:
 
-## What it is useful for
-
-plextool is a CLI toolkit for looking after a Plex Media Server: fixing things Plex's web interface can't, giving CLI methods to things that would otherwise need many clicks through the web interface for, for server maintenance over SSH, and for finding and fixing problems in large libraries.  Typical jobs:
 - Fixing things the Plex web interface can’t.
 - Replacing long click-throughs/repetitive tasks in the web interface with one command.
 - Maintaining a server over SSH/Cli/headless.
